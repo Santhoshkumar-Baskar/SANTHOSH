@@ -1,0 +1,18 @@
+.orange{
+    height: 34vh;
+    background-color: orange;
+}
+.white{
+    height: 34vh;
+    background-color: rgb(246, 246, 246);
+    display: flex;
+    justify-content: center;
+    transition: all 2s ease-in;
+}
+.green{
+    height: 34vh;
+    background-color: green;
+}
+.white>img:hover{
+    transform: rotate(360deg);
+}

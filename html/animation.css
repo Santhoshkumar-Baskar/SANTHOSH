@@ -1,0 +1,90 @@
+*{padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+.outer{
+    background-image: linear-gradient(white,pink,aqua);
+    height: 200vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 90px;
+ 
+}
+
+.outer>.card1{
+    height: 200px;
+    width: 300px;
+    border: 3px solid rgb(0, 0, 0);
+    animation: box 2s ease-in infinite alternate;
+}
+.card1>.box1{
+    height:80px;
+    width: 100px;
+    background-color: violet;
+    transition: 1s;
+    animation: box 2s ease-in infinite alternate;
+}
+.outer> .card2{
+    height: 200px;
+    width: 300px;
+    border: 3px solid rgb(0, 0, 0);
+    animation: card2 1s linear infinite forwards;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+}
+.card2 > .box2{
+    height:80px ;
+    width: 100px;
+    border: 3px solid rgb(0, 0, 0);
+    animation: card2 2s linear infinite alternate;
+}
+.outer > .card3
+{
+    height: 300px;
+    width: 300px;
+    border: 3px solid rgb(0, 0, 0);
+    border-radius:70%;
+     animation: rotate 2s linear infinite forwards;
+     background-color: black;
+}
+.card3 > .box3{
+    height: 80px;
+    width: 80px;
+    border: 3px solid rgb(0, 0, 0);
+    border-radius:70%;
+    background-color: black ;
+     animation: rotate 2s linear infinite alternate;
+
+}
+@keyframes box{
+    from{
+
+    }
+    to{
+        transform: translate(200px);
+        border-radius: 100%;
+        background-color: rgb(129, 11, 11);
+    }
+}
+@keyframes card2{
+    from{
+
+    }
+    to{
+        transform: rotate(360deg);
+        background-color: rgb(129, 11, 11);
+    }
+}
+@keyframes rotate{
+    from{
+
+    }
+    to{
+        transform: rotate(360deg);
+        background-color: rgb(255, 255, 255);
+    }
+}
